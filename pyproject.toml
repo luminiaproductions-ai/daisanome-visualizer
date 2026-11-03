@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "daisanome-visualizer"
+version = "1.0.0"
+authors = [{ name = "Luminia Sovereign Systems", email = "engineering@luminiaproductions.com" }]
+description = "Through-Wall Spatial RF & Doppler Radar Visualizer for the DaisaNOme Neural Model"
+readme = "README.md"
+requires-python = ">=3.9"
+
+[project.scripts]
+daisanome-viz = "daisanome_viz.cli:main"
